@@ -70,7 +70,7 @@
    "key": "ai_huangguo_duanju",
    "name": "成人AI｜黄果短剧",
    "type": 1,
-   "api": "http://127.0.0.1:18990/hg/ai-duanju/api.php/provide/vod/",
+   "api": "http://192.168.31.121:18990/hg/ai-duanju/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "categories": [
@@ -81,7 +81,7 @@
    "key": "ai_huangguo_manju",
    "name": "成人AI｜黄果漫剧",
    "type": 1,
-   "api": "http://127.0.0.1:18990/hg/ai-manju/api.php/provide/vod/",
+   "api": "http://192.168.31.121:18990/hg/ai-manju/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "categories": [
@@ -92,7 +92,7 @@
    "key": "ai_huangguo_all",
    "name": "成人AI｜黄果全站",
    "type": 1,
-   "api": "http://127.0.0.1:18990/hg/all/api.php/provide/vod/",
+   "api": "http://192.168.31.121:18990/hg/all/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "categories": [
